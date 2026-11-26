@@ -1,0 +1,1 @@
+function e(e,t){if(e==null||e===``)return t;let n=e;try{for(let e=0;e<2&&typeof n==`string`;e++)n=JSON.parse(n);return n}catch{return t}}function t(t){let n=e(t,[]);return Array.isArray(n)?n.filter(e=>typeof e==`string`):[]}function n(e=null){return{id:e}}export{e as n,t as r,n as t};

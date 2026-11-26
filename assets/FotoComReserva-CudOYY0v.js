@@ -1,0 +1,1 @@
+import{X as e,_t as t}from"./index-k0-Jv4T-.js";var n=t(),r=e();function i({src:e,className:t,alt:i=``,reserva:a}){let[o,s]=(0,n.useState)(null);return!e||o===e?(0,r.jsx)(r.Fragment,{children:a}):(0,r.jsx)(`img`,{src:e,alt:i,referrerPolicy:`no-referrer`,onError:()=>s(e),className:t})}export{i as t};

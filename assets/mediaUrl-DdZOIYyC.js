@@ -1,0 +1,1 @@
+import{tt as e}from"./index-k0-Jv4T-.js";async function t(t){let{data:n,error:r}=await e.storage.from(`youtube-media`).createSignedUrl(t,3600);if(r||!n?.signedUrl)throw Error(`Não foi possível abrir a mídia. Confira sua sessão e o acesso ao canal.`);return n.signedUrl}export{t as urlMidiaAutorizada};

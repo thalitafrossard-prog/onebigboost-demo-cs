@@ -1,0 +1,1 @@
+import{x as e}from"./index-k0-Jv4T-.js";var t=e(`chevron-up`,[[`path`,{d:`m18 15-6-6-6 6`,key:`153udz`}]]);export{t};
